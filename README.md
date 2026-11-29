@@ -1,5 +1,6 @@
 ## Hi there 👋
-
+I am currently working on something cool! 
+How to reach me: https://www.linkedin.com/in/sherell-chew-66419427a/ 
 <!--
 **sherellchew/sherellchew** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
